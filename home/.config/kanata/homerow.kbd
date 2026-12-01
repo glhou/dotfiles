@@ -12,7 +12,7 @@
 )
 
 (defchordsv2
-  (j k l) esc 10 all-released ()
+  (j k l) esc 30 all-released ()
 )
 
 (defvar
