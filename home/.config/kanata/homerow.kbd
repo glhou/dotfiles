@@ -33,8 +33,8 @@
   (u i) @rp $concurrent-time all-released ()
   (q w) { $concurrent-time all-released ()
   (o p) } $concurrent-time all-released ()
-  (z x) < $concurrent-time all-released ()
-  (. /) > $concurrent-time all-released ()
+  (z x) @lt $concurrent-time all-released ()
+  (. /) @gt $concurrent-time all-released ()
   (g h) _ $concurrent-time all-relesed ()
 )
 
