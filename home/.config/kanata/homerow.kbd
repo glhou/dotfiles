@@ -31,9 +31,9 @@
   (u i) @rp $concurrent-time all-released ()
   (q w) { $concurrent-time all-released ()
   (o p) } $concurrent-time all-released ()
-  (z x) < $concurrent-time all_released ()
-  (. /) > $concurrent-time all_released ()
-  (g h) _ $concurrent-time all_relesed ()
+  (z x) < $concurrent-time all-released ()
+  (. /) > $concurrent-time all-released ()
+  (g h) _ $concurrent-time all-relesed ()
 )
 
 (defalias
