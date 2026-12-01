@@ -19,7 +19,6 @@
   us (unicode "_")
   lb (unicode "{")
   rb (unicode "}")
-  quote (unicode "\"")
   dq (unicode r#"""#)
 )
 
