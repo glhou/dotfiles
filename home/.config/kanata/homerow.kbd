@@ -17,6 +17,8 @@
   lt (unicode "<")
   gt (unicode ">")
   us (unicode "_")
+  lb (unicode "{")
+  rb (unicode "}")
 )
 
 
