@@ -14,6 +14,7 @@
 (defchordsv2
   (j k l) esc 30 all-released ()
   (m ,) [ 30 all-released ()
+  (c v) ] 30 all-released ()
 )
 
 (defvar
