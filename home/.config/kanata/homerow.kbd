@@ -11,12 +11,17 @@
   f1 f2 f3 f4 f5 f6 f7 f8 f9 f10 f11 f12
 )
 
+(defalias
+  lp (unicode "(")
+  rp (unicode ")")
+)
+
 (defchordsv2
   (j k l) esc 30 all-released ()
   (m ,) [ 30 all-released ()
   (c v) ] 30 all-released ()
-  (e r) ) 30 all-released ()
-  (u i) ( 30 all-released ()
+  (e r) lp 30 all-released ()
+  (u i) rp 30 all-released ()
 )
 
 (defvar
