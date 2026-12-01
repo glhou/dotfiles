@@ -20,8 +20,8 @@
   (j k l) esc 30 all-released ()
   (m ,) [ 30 all-released ()
   (c v) ] 30 all-released ()
-  (e r) lp 30 all-released ()
-  (u i) rp 30 all-released ()
+  (e r) @lp 30 all-released ()
+  (u i) @rp 30 all-released ()
 )
 
 (defvar
