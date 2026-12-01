@@ -25,12 +25,14 @@
 
 (defchordsv2
   (j k l) esc concurrent-time all-released ()
-  (m ,) [ concurrent-time all-released ()
-  (c v) ] concurrent-time all-released ()
-  (e r) @rp concurrent-time all-released ()
-  (u i) @lp concurrent-time all-released ()
-  (q w) } concurrent-time all-released
-  (o p) { concurrent-time all-released
+  (m ,) ] concurrent-time all-released ()
+  (c v) [ concurrent-time all-released ()
+  (e r) @lp concurrent-time all-released ()
+  (u i) @rp concurrent-time all-released ()
+  (q w) { concurrent-time all-released ()
+  (o p) } concurrent-time all-released ()
+  (z x) < concurrent_time all_released ()
+  (. /) > concurrent_time all_released ()
 )
 
 (defalias
