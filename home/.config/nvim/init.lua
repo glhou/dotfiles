@@ -856,8 +856,8 @@ do
   })
 
   vim.lsp.enable { 'ruff', 'biome', 'vtsls', 'jinja_lsp', 'gopls', 'rust_analyzer', 'lua_ls', 'goimports', 'tailwindcss' }
-  vim.lsp.enable 'pyrefly'
-  -- vim.lsp.enable 'ty'
+  -- vim.lsp.enable 'pyrefly'
+  vim.lsp.enable 'ty'
 
   local function lsp_check()
     if vim.fn.executable 'uv' ~= 1 then
