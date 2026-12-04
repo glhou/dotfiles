@@ -207,7 +207,7 @@ end
 -- basic keymaps
 -- ============================================================
 do
-  reqire 'custom.keymaps'
+  require 'custom.keymaps'
   -- [[ Basic Keymaps ]]
   --  See `:help vim.keymap.set()`
 
