@@ -208,6 +208,8 @@ end
 -- ============================================================
 do
   require 'custom.keymaps'
+  require 'custom.auto_commands'
+  require 'custom.commands'
 end
 
 -- ============================================================
