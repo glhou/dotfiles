@@ -1,4 +1,6 @@
-function setup(gh)
+local M = {}
+
+function M.setup(gh)
   -- vim.pack.add{gh 'NMAC427/guess-indent.nvim'}
   -- require('guess-indent').setup{}
 
@@ -92,3 +94,5 @@ function setup(gh)
   statusline.section_location = function() return '%2l:%-2v' end
   require('mini.pairs').setup()
 end
+
+return M
