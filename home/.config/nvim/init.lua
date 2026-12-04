@@ -200,6 +200,7 @@ end
 -- Parser installation, syntax highlighting, folds, indentation
 -- ============================================================
 do
+  require("custom.treesitter").setup(gh)
   -- [[ Configure Treesitter ]]
   vim.pack.add { { src = gh 'nvim-treesitter/nvim-treesitter', version = 'main' } }
   local parsers = { 'bash', 'c', 'diff', 'html', 'lua', 'luadoc', 'markdown', 'markdown_inline', 'query', 'vim', 'vimdoc', 'jinja' }
