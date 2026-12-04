@@ -107,6 +107,7 @@ end
 -- vim.pack intro, build hooks
 -- ============================================================
 do
+  require 'custom.plugin_setup'
 end
 
 ---Because most plugins are hosted on GitHub, you can use the helper
