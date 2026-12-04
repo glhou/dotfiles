@@ -160,7 +160,7 @@ local function gh(repo) return 'https://github.com/' .. repo end
 -- guess-indent, gitsigns, which-key, colorscheme, todo-comments, mini modules
 -- ============================================================
 do
-  require 'custom.ui'.setup(gh)
+  require('custom.ui').setup(gh)
 end
 
 -- ============================================================
