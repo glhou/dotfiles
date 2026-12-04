@@ -1,5 +1,5 @@
 local M = {}
-function M.setup()
+function M.setup(gh)
   -- [[ LSP Configuration ]]
 
   -- Useful status updates for LSP.
