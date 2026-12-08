@@ -48,6 +48,7 @@ opencode = "latest"
 "~/.config/nvim" = { mode = "track" }
 "~/.config/wezterm" = { mode = "track" }
 "~/.config/zellij" = { mode = "track" }
+"~/.config/rex" = { mode = "track" }
 
 [bootstrap.services.mise-history]
 builtin = "history-watch"
