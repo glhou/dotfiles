@@ -62,10 +62,10 @@ on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
     alt-3 = 'workspace Postman'
     alt-4 = 'workspace Other'
 
-    alt-alt-1 = ['move-node-to-workspace Dev/Browse', 'workspace Dev/Browse']
-    alt-alt-2 = ['move-node-to-workspace Slack', 'workspace Slack']
-    alt-alt-3 = ['move-node-to-workspace Postman', 'workspace Postman']
-    alt-alt-4 = ['move-node-to-workspace Other', 'workspace Other']
+    alt-shift-1 = ['move-node-to-workspace Dev/Browse', 'workspace Dev/Browse']
+    alt-shift-2 = ['move-node-to-workspace Slack', 'workspace Slack']
+    alt-shift-3 = ['move-node-to-workspace Postman', 'workspace Postman']
+    alt-shift-4 = ['move-node-to-workspace Other', 'workspace Other']
 
 
     alt-shift-c = 'reload-config'
