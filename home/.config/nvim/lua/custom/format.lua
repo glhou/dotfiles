@@ -33,6 +33,7 @@ function M.setup(gh)
       typescript = { 'biome-check' },
       typescriptreact = { 'biome-check' },
       json = { 'biome-check' },
+      jsonc = { 'biome-check' },
       sh = { 'shfmt' },
       markdown = { 'prettier', 'markdown-toc', 'markdownlint-cli2' },
       sql = { 'pg_format' },
