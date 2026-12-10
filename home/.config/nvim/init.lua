@@ -193,6 +193,7 @@ do
   require('custom.modules.py_refactory').setup()
   require 'custom.modules.term_ctrl_s'
   require('custom.functions.clean_lsp_logs').clean()
+  require('custom.modules.nmux').setup()
   require 'custom.plugins'
 end
 
