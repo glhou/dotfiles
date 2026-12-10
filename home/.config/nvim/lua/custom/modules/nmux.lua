@@ -14,7 +14,7 @@ local function getcwd()
 end
 
 function M.setup()
-  local cwd = getcwd()
+  local path = vim.fn.getcwd()
   vim.fn.serverstart()
   vim.cmd 'silent detach!'
 end
