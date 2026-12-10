@@ -6,6 +6,10 @@ local function set_name()
   vim.fn.serverstart(path)
 end
 
+local function set_keybind()
+  vim.keymap.set("n", "<leader>h", "")
+end
+
 function M.setup()
   set_name()
   vim.cmd 'silent detach!'
