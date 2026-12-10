@@ -6,9 +6,7 @@ local function set_name()
   vim.fn.serverstart(path)
 end
 
-local function set_keybind()
-  vim.keymap.set("n", "<leader>h", "")
-end
+local function set_keybind() vim.keymap.set('n', '<leader>h', '<CMD>:connect<CR>') end
 
 function M.setup()
   set_name()
