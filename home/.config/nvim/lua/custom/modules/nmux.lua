@@ -11,6 +11,7 @@ local function set_keybind() vim.keymap.set('n', '<leader>h', '<CMD>:connect<CR>
 function M.setup()
   set_name()
   vim.cmd 'silent detach!'
+  set_keybind()
 end
 
 return M
