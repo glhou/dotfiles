@@ -39,8 +39,8 @@
   (o p) @rb $concurrent-time all-released ()
   (z x) @lt $concurrent-time all-released ()
   (. /) @gt $concurrent-time all-released ()
-  (g h) @us $concurrent-time all-released ()
-  (b n) @dq $concurrent-time all-released ()
+  (i o) @us $concurrent-time all-released ()
+  (w e) @dq $concurrent-time all-released ()
 )
 
 (defalias
