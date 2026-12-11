@@ -9,6 +9,10 @@
       "src": "https://github.com/L3MON4D3/LuaSnip",
       "version": "2.0.0 - 3.0.0"
     },
+    "agentic.nvim": {
+      "rev": "4750d6ce4298b3018dd67f975a1457afbeeaa09f",
+      "src": "https://github.com/carlos-algms/agentic.nvim"
+    },
     "blink.cmp": {
       "rev": "78336bc89ee5365633bcf754d93df01678b5c08f",
       "src": "https://github.com/saghen/blink.cmp",
@@ -117,8 +121,7 @@
     },
     "nvim-treesitter": {
       "rev": "0153df68b44fa97a3e11696ca55cbdd7a6d42398",
-      "src": "https://github.com/nvim-treesitter/nvim-treesitter",
-      "version": "'main'"
+      "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "octo.nvim": {
       "rev": "37a416818c61bd2d150498e2f601744e5329e2eb",
