@@ -28,6 +28,7 @@ pager = "less -FRX"
 paginate = "auto"
 editor = "nvim"
 merge-editor = "diffconflicts"
+diff-editor = ["nvim", "-c", "JJDiffConflicts", "$output", "$left", "$right"]
 
 [merge-tools.vimdiff]
 program="nvim"
