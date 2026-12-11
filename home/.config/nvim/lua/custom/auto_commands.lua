@@ -56,6 +56,6 @@ vim.api.nvim_create_autocmd('BufWritePre', {
       filter = function(action) return action.client_id and vim.lsp.get_client_by_id(action.client_id).name == 'biome' end,
       apply = true,
     }
-    vim.lsp.buf.format { async = false }
+    vim.lsp.buf.format { name = 'biome', async = false }
   end,
 })
