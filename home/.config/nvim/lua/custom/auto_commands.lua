@@ -47,9 +47,12 @@ vim.api.nvim_create_autocmd('User', {
 -- Biome auto organize import
 vim.api.nvim_create_autocmd('BufWritePre', {
   pattern = { '*.js', '*.jsx', '*.ts', '*.tsx', '*.json' },
-  callback = function()
+  callback = function(args)
     vim.lsp.buf.code_action {
-      context = { only = { 'quickfix', 'source.organizeImports' } },
+      context = {
+        only = { 'quickfix', 'source.organizeImports' },
+        diagnostics = vim.diagnostic.get(args.buf),
+      },
       apply = true,
     }
     vim.lsp.buf.format { async = false }
