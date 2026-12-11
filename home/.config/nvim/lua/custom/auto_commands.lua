@@ -43,3 +43,15 @@ vim.api.nvim_create_autocmd('User', {
   end,
   desc = 'Auto-save all bufs after LSP rename',
 })
+
+-- Biome auto organize import
+vim.api.nvim_create_autocmd('BufWritePre', {
+  pattern = { '*.js', '*.jsx', '*.ts', '*.tsx', '*.json' },
+  callback = function()
+    vim.lsp.buf.code_action {
+      context = { only = { 'source.organizeImports.biome' } },
+      apply = true,
+    }
+    vim.lsp.buf.format { async = false }
+  end,
+})
