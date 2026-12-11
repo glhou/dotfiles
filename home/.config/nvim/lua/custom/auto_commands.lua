@@ -49,7 +49,7 @@ vim.api.nvim_create_autocmd('BufWritePre', {
   pattern = { '*.js', '*.jsx', '*.ts', '*.tsx', '*.json' },
   callback = function()
     vim.lsp.buf.code_action {
-      context = { only = { 'quickfix.biome', 'source.organizeImports.biome' } },
+      context = { only = { 'quickfix', 'source.organizeImports' } },
       apply = true,
     }
     vim.lsp.buf.format { async = false }
