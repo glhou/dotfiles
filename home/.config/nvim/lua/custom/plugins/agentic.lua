@@ -6,7 +6,7 @@ require('agentic').setup {
   provider = 'mistral-vibe-acp',
   diff_preview = {
     enabled = true,
-    layout = 'split', -- "split" (side-by-side) or "inline"
+    layout = 'inline', -- "split" (side-by-side) or "inline"
   },
 }
 
