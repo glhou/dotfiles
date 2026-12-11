@@ -4,6 +4,10 @@ vim.pack.add {
 
 require('agentic').setup {
   provider = 'mistral-vibe-acp',
+  diff_preview = {
+    enabled = true,
+    layout = 'split', -- "split" (side-by-side) or "inline"
+  },
 }
 
 local agentic = require 'agentic'
